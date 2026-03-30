@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPLEMAX - Nivel Olimpia | Suplementos de Élite</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* --- ESTILOS DE DISEÑO PREMIUM (Inspiración Apple) --- */
+        :root {
+            --borde-color: #d2d2d7; /* Gris sutil */
+            --texto-principal: #1d1d1f; /* Negro casi negro */
+            --texto-secundario: #86868b; /* Gris para subtítulos */
+            --color-acento: #0071e3; /* Azul enlaces Apple */
+            --espaciado-seccion: 120px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            color: var(--texto-principal);
+            background-color: #fff;
+            line-height: 1.5;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* --- CABECERA SUPERIOR --- */
+        header {
+            background-color: rgba(251, 251, 253, 0.85);
+            backdrop-filter: blur(20px);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid #f2f2f2;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+            height: 48px;
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 20px;
+            text-decoration: none;
+            color: var(--texto-principal);
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--texto-principal);
+            font-size: 13px;
+            font-weight: 400;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--color-acento);
+        }
+
+        .cart-icon {
+            font-size: 16px;
+            text-decoration: none;
+            color: var(--texto-principal);
+        }
+
+        /* --- SECCIÓN HERO (Presentación Principal) --- */
+        .hero {
+            text-align: center;
+            padding: 160px 20px 80px; /* Más espacio arriba */
+            background-color: #fbfbfd;
+        }
+
+        .hero-headline {
+            font-size: 64px; /* Aún más grande */
+            font-weight: 700;
+            letter-spacing: -1.5px;
+            line-height: 1.1;
+            margin-bottom: 15px;
+        }
+
+        .hero-subheadline {
+            font-size: 26px;
+            font-weight: 400;
+            color: var(--texto-secundario);
+            margin-bottom: 30px;
+        }
+
+        .cta-link {
+            font-size: 21px;
+            color: var(--color-acento);
+            text-decoration: none;
+        }
+
+        .cta-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Imagen Hero: Bote premium con fondo blanco */
+        .hero-image {
+            width: 100%;
+            max-width: 700px;
+            margin: 60px auto 0;
+            display: block;
+        }
+
+        /* --- SECCIÓN PRODUCTOS MÁS VENDIDOS (Cuadrícula Premium) --- */
+        .best-sellers {
+            max-width: 1200px;
+            margin: var(--espaciado-seccion) auto;
+            padding: 0 30px;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 48px;
+            font-weight: 600;
+            margin-bottom: 70px;
+            letter-spacing: -1px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 50px; /* Más espacio entre productos */
+        }
+
+        /* Tarjeta de Producto con efecto de sombra premium */
+        .product-card {
+            background: #fff;
+            padding: 35px;
+            border-radius: 20px;
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            border: 1px solid #f2f2f2;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.06); /* Sombra suave y grande */
+            border-color: #e5e5e5;
+        }
+
+        /* Imágenes de Producto: Uniformes y limpias */
+        .product-image {
+            height: 220px;
+            width: auto;
+            margin-bottom: 30px;
+            object-fit: contain;
+        }
+
+        .product-name {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .product-description {
+            font-size: 15px;
+            color: var(--texto-secundario);
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .product-price {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 25px;
+        }
+
+        /* Botón Añadir: Estilo Píldora Apple */
+        .add-to-cart-btn {
+            background-color: var(--color-acento);
+            color: #fff;
+            border: none;
+            padding: 10px 22px;
+            border-radius: 980px;
+            font-size: 13px;
+            font-weight: 400;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .add-to-cart-btn:hover {
+            background-color: #0077ed;
+        }
+
+        /* --- PIE DE PÁGINA --- */
+        footer {
+            background-color: #f5f5f7;
+            padding: 60px 30px;
+            text-align: center;
+            font-size: 13px;
+            color: var(--texto-secundario);
+            border-top: 1px solid #e5e5e5;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-
